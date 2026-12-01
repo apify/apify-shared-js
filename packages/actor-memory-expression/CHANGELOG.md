@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.0.4](https://github.com/apify/apify-shared-js/compare/%40apify%2Factor-memory-expression%401.0.3...%40apify%2Factor-memory-expression%401.0.4) (2026-12-01)
+
+**Note:** Version bump only for package @apify/actor-memory-expression
+
+
+
+
+
 ## [1.0.3](https://github.com/apify/apify-shared-js/compare/%40apify%2Factor-memory-expression%401.0.2...%40apify%2Factor-memory-expression%401.0.3) (2026-11-11)
 
 **Note:** Version bump only for package @apify/actor-memory-expression

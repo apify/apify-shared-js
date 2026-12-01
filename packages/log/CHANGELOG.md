@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [3.1.0](https://github.com/apify/apify-shared-js/compare/%40apify%2Flog%403.0.2...%40apify%2Flog%403.1.0) (2026-12-01)
+
+### Features
+
+* **log:** redact secrets from log lines ([#747](https://github.com/apify/apify-shared-js/issues/747)) ([6f79de8](https://github.com/apify/apify-shared-js/commit/6f79de84a2977ccd73cc6eb71012f7a1be9ae82d))
+
+
 ## [3.0.2](https://github.com/apify/apify-shared-js/compare/%40apify%2Flog%403.0.1...%40apify%2Flog%403.0.2) (2026-11-11)
 
 **Note:** Version bump only for package @apify/log
