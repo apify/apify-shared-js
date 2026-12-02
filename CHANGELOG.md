@@ -9,7 +9,7 @@ See the changelogs of each package:
 package | version | changelog
 --------|---------|----------
 `@apify/actor-categories` | 1.4.0 | [CHANGELOG](./packages/actor-categories/CHANGELOG.md)
-`@apify/actor-memory-expression` | 1.0.5 | [CHANGELOG](./packages/actor-memory-expression/CHANGELOG.md)
+`@apify/actor-memory-expression` | 1.0.6 | [CHANGELOG](./packages/actor-memory-expression/CHANGELOG.md)
 `@apify/consts` | 3.2.0 | [CHANGELOG](./packages/consts/CHANGELOG.md)
 `@apify/datastructures` | 3.0.1 | [CHANGELOG](./packages/datastructures/CHANGELOG.md)
 `@apify/git` | 3.0.1 | [CHANGELOG](./packages/git/CHANGELOG.md)
@@ -18,7 +18,7 @@ package | version | changelog
 `@apify/input_secrets` | 2.0.12 | [CHANGELOG](./packages/input_secrets/CHANGELOG.md)
 `@apify/json_schemas` | 1.0.3 | [CHANGELOG](./packages/json_schemas/CHANGELOG.md)
 `@apify/log` | 3.1.1 | [CHANGELOG](./packages/log/CHANGELOG.md)
-`@apify/markdown` | 4.1.7 | [CHANGELOG](./packages/markdown/CHANGELOG.md)
+`@apify/markdown` | 4.1.8 | [CHANGELOG](./packages/markdown/CHANGELOG.md)
 `@apify/payment_qr_codes` | 1.0.1 | [CHANGELOG](./packages/payment_qr_codes/CHANGELOG.md)
 `@apify/pseudo_url` | 3.0.4 | [CHANGELOG](./packages/pseudo_url/CHANGELOG.md)
 `@apify/timeout` | 1.1.0 | [CHANGELOG](./packages/timeout/CHANGELOG.md)
