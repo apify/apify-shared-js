@@ -45,7 +45,7 @@
     "dependencies": {
         "@apify/consts": "workspace:^",
         "@apify/log": "workspace:^",
-        "mathjs": "^15.2.0"
+        "mathjs": "^15.3.0"
     },
     "engines": {
         "node": ">=22"
