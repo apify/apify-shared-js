@@ -1,6 +1,6 @@
 {
     "name": "@apify/actor-memory-expression",
-    "version": "1.0.3",
+    "version": "1.0.6",
     "description": "Utility to evaluate dynamic memory expressions for Apify actors.",
     "type": "module",
     "main": "./dist/index.js",
@@ -45,7 +45,7 @@
     "dependencies": {
         "@apify/consts": "workspace:^",
         "@apify/log": "workspace:^",
-        "mathjs": "^15.2.0"
+        "mathjs": "^15.3.0"
     },
     "engines": {
         "node": ">=22"

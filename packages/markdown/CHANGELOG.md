@@ -3,6 +3,30 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [4.1.8](https://github.com/apify/apify-shared-js/compare/%40apify%2Fmarkdown%404.1.7...%40apify%2Fmarkdown%404.1.8) (2026-12-02)
+
+**Note:** Version bump only for package @apify/markdown
+
+
+
+
+
+## [4.1.7](https://github.com/apify/apify-shared-js/compare/%40apify%2Fmarkdown%404.1.6...%40apify%2Fmarkdown%404.1.7) (2026-12-01)
+
+**Note:** Version bump only for package @apify/markdown
+
+
+
+
+
+## [4.1.6](https://github.com/apify/apify-shared-js/compare/%40apify%2Fmarkdown%404.1.5...%40apify%2Fmarkdown%404.1.6) (2026-12-01)
+
+**Note:** Version bump only for package @apify/markdown
+
+
+
+
+
 ## [4.1.5](https://github.com/apify/apify-shared-js/compare/%40apify%2Fmarkdown%404.1.4...%40apify%2Fmarkdown%404.1.5) (2026-11-25)
 
 **Note:** Version bump only for package @apify/markdown

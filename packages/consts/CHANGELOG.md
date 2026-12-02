@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [3.2.0](https://github.com/apify/apify-shared-js/compare/%40apify%2Fconsts%403.1.0...%40apify%2Fconsts%403.2.0) (2026-12-01)
+
+### Features
+
+* **consts:** add `APIFY_USER_IS_PREPAID` env var ([#749](https://github.com/apify/apify-shared-js/issues/749)) ([19be284](https://github.com/apify/apify-shared-js/commit/19be284b1b2a6baf95dba86fff4acef1bb6828f9))
+
+
 # [3.1.0](https://github.com/apify/apify-shared-js/compare/%40apify%2Fconsts%403.0.1...%40apify%2Fconsts%403.1.0) (2026-11-11)
 
 ### Features

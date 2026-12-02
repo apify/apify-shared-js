@@ -3,6 +3,22 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [4.0.12](https://github.com/apify/apify-shared-js/compare/%40apify%2Finput_schema%404.0.11...%40apify%2Finput_schema%404.0.12) (2026-12-01)
+
+**Note:** Version bump only for package @apify/input_schema
+
+
+
+
+
+## [4.0.11](https://github.com/apify/apify-shared-js/compare/%40apify%2Finput_schema%404.0.10...%40apify%2Finput_schema%404.0.11) (2026-12-01)
+
+**Note:** Version bump only for package @apify/input_schema
+
+
+
+
+
 ## [4.0.10](https://github.com/apify/apify-shared-js/compare/%40apify%2Finput_schema%404.0.9...%40apify%2Finput_schema%404.0.10) (2026-11-25)
 
 **Note:** Version bump only for package @apify/input_schema
