@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [3.3.0](https://github.com/apify/apify-shared-js/compare/%40apify%2Fconsts%403.2.0...%40apify%2Fconsts%403.3.0) (2026-12-02)
+
+### Features
+
+* add server Actor header names constants ([#748](https://github.com/apify/apify-shared-js/issues/748)) ([625db75](https://github.com/apify/apify-shared-js/commit/625db75c91aff7674485ccb5ad5f3e46667c8ead))
+
+
 # [3.2.0](https://github.com/apify/apify-shared-js/compare/%40apify%2Fconsts%403.1.0...%40apify%2Fconsts%403.2.0) (2026-12-01)
 
 ### Features

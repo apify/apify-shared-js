@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.0.5](https://github.com/apify/apify-shared-js/compare/%40apify%2Fpseudo_url%403.0.4...%40apify%2Fpseudo_url%403.0.5) (2026-12-02)
+
+**Note:** Version bump only for package @apify/pseudo_url
+
+
+
+
+
 ## [3.0.4](https://github.com/apify/apify-shared-js/compare/%40apify%2Fpseudo_url%403.0.3...%40apify%2Fpseudo_url%403.0.4) (2026-12-01)
 
 **Note:** Version bump only for package @apify/pseudo_url
