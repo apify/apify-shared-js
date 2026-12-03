@@ -1,0 +1,8 @@
+{
+  "denyGlobs": [
+    "packages/input_secrets/src/**",
+    "packages/utilities/src/crypto.ts",
+    "packages/utilities/src/hmac.ts",
+    "packages/payment_qr_codes/src/**"
+  ]
+}
