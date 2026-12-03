@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.0.5](https://github.com/apify/apify-shared-js/compare/%40apify%2Fjson_schemas%401.0.4...%40apify%2Fjson_schemas%401.0.5) (2026-12-03)
+
+**Note:** Version bump only for package @apify/json_schemas
+
+
+
+
+
 ## [1.0.4](https://github.com/apify/apify-shared-js/compare/%40apify%2Fjson_schemas%401.0.3...%40apify%2Fjson_schemas%401.0.4) (2026-12-02)
 
 **Note:** Version bump only for package @apify/json_schemas

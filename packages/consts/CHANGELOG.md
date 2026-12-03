@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.3.1](https://github.com/apify/apify-shared-js/compare/%40apify%2Fconsts%403.3.0...%40apify%2Fconsts%403.3.1) (2026-12-03)
+
+### Bug Fixes
+
+* **consts:** rename `APIFY_USER_IS_PREPAID` to `APIFY_USER_IS_ANONYMOUS` ([#753](https://github.com/apify/apify-shared-js/issues/753)) ([1023181](https://github.com/apify/apify-shared-js/commit/10231819373513cacd2e2cd55b259f73f68b0203)), closes [#749](https://github.com/apify/apify-shared-js/issues/749)
+
+
 # [3.3.0](https://github.com/apify/apify-shared-js/compare/%40apify%2Fconsts%403.2.0...%40apify%2Fconsts%403.3.0) (2026-12-02)
 
 ### Features
