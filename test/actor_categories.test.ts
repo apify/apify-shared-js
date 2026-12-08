@@ -71,6 +71,13 @@ describe('getCategoryWithAncestorIds', () => {
             CATEGORY_ID.MAPS_AND_LOCAL_BUSINESSES,
         ]);
     });
+
+    it('follows a tenancy up to the Server Actor interface', () => {
+        expect(getCategoryWithAncestorIds(CATEGORY_ID.SINGLE_TENANT_SERVER)).toEqual([
+            CATEGORY_ID.SINGLE_TENANT_SERVER,
+            CATEGORY_ID.SERVER_ACTOR,
+        ]);
+    });
 });
 
 describe('expandWithAncestorIds', () => {

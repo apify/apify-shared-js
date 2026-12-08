@@ -1155,7 +1155,14 @@ export const LABEL_CATEGORIES = [
 export const INTERFACE_CATEGORIES = [
     {
         id: 'RUN',
-        name: 'Run',
+        name: 'Input',
+        parentCategoryId: null,
+        group: CATEGORY_GROUP.LABEL,
+        depth: null,
+    },
+    {
+        id: 'SERVER_ACTOR',
+        name: 'Server',
         parentCategoryId: null,
         group: CATEGORY_GROUP.LABEL,
         depth: null,
@@ -1163,14 +1170,14 @@ export const INTERFACE_CATEGORIES = [
     {
         id: 'MULTI_TENANT_SERVER',
         name: 'Multi-tenant Server',
-        parentCategoryId: null,
+        parentCategoryId: 'SERVER_ACTOR',
         group: CATEGORY_GROUP.LABEL,
         depth: null,
     },
     {
         id: 'SINGLE_TENANT_SERVER',
         name: 'Single-tenant Server',
-        parentCategoryId: null,
+        parentCategoryId: 'SERVER_ACTOR',
         group: CATEGORY_GROUP.LABEL,
         depth: null,
     },
