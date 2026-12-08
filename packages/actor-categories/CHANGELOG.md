@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [1.5.0](https://github.com/apify/apify-shared-js/compare/%40apify%2Factor-categories%401.4.0...%40apify%2Factor-categories%401.5.0) (2026-12-08)
+
+### Features
+
+* **actor-categories:** add the Server Actor interface category ([#756](https://github.com/apify/apify-shared-js/issues/756)) ([f43b624](https://github.com/apify/apify-shared-js/commit/f43b624e7673fb24f038140d30721e460fd84b38)), closes [apify/apify-core#34132](https://github.com/apify/apify-core/issues/34132) [apify/apify-core#34130](https://github.com/apify/apify-core/issues/34130)
+
+
 # [1.4.0](https://github.com/apify/apify-shared-js/compare/%40apify%2Factor-categories%401.3.0...%40apify%2Factor-categories%401.4.0) (2026-11-24)
 
 ### Features
