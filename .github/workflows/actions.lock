@@ -11,6 +11,7 @@ workflows:
         - 'actions/checkout@v6.1.0'
         - 'actions/setup-node@v6.5.0'
         - 'apify/actions@v1.1.2'
+        - 'apify/actions@v1.15.0'
         - 'apify/actions@v1.4.0'
         - 'nick-fields/retry@v4.0.0'
     '.github/workflows/test_and_release.yaml':
@@ -61,6 +62,11 @@ dependencies:
     'apify/actions@v1.10.0':
         ref: 'v1.10.0'
         commit: 'sha1-62f09e2456d6bfab33891dc37a604c67aeb98298'
+        owner_id: 24586296
+        repo_id: 1238646352
+    'apify/actions@v1.15.0':
+        ref: 'v1.15.0'
+        commit: 'sha1-fdcde7e606040a4668377b94402d43f37acd5b19'
         owner_id: 24586296
         repo_id: 1238646352
     'apify/actions@v1.4.0':
