@@ -12,3 +12,4 @@ export * from './code_hash_manager.js';
 export * from './hmac.js';
 export * from './storages.js';
 export * from './parse_boolean.js';
+export * from './event_titles.js';

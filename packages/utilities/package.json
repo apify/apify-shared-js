@@ -44,7 +44,8 @@
     },
     "dependencies": {
         "@apify/consts": "workspace:^",
-        "@apify/log": "workspace:^"
+        "@apify/log": "workspace:^",
+        "pluralize": "^8.0.0"
     },
     "engines": {
         "node": ">=22"
