@@ -171,7 +171,14 @@ export function normalizeUrl(url: string, keepFragment?: boolean) {
 
     const protocol = urlObj.protocol.toLowerCase();
     const host = urlObj.host.toLowerCase();
-    const path = urlObj.pathname.replace(/\/$/, '');
+    // RFC 3986 6.2.2: `%7E` is `~` and `%7e` is `%7E`, so the same page linked
+    // either way gets the same key. Encoded reserved characters stay encoded
+    const path = urlObj.pathname
+        .replace(/%([0-9a-f]{2})/gi, (_match, hex: string) => {
+            const char = String.fromCharCode(parseInt(hex, 16));
+            return /[A-Za-z0-9\-._~]/.test(char) ? char : `%${hex.toUpperCase()}`;
+        })
+        .replace(/\/$/, '');
     const search = searchParams.toString() ? `?${searchParams}` : '';
     const hash = keepFragment ? urlObj.hash : '';
 
