@@ -530,6 +530,16 @@ describe('utilities.client', () => {
             expect(normalizeUrl('http://example.com/?utm_campaign=xyz&utm_source=neco')).toEqual('http://example.com');
         });
 
+        it('should normalize percent-encoding in the path', () => {
+            expect(normalizeUrl('https://example.com/%7Euser/')).toEqual('https://example.com/~user');
+            expect(normalizeUrl('https://example.com/%41%62c-%5f.%2E')).toEqual('https://example.com/Abc-_..');
+            expect(normalizeUrl('https://example.com/a%2fb%3a%e2%82%ac')).toEqual(
+                'https://example.com/a%2Fb%3A%E2%82%AC',
+            );
+            expect(normalizeUrl('https://example.com/a%2Fb')).toEqual('https://example.com/a%2Fb');
+            expect(normalizeUrl('https://example.com/€')).toEqual('https://example.com/%E2%82%AC');
+        });
+
         it('should sort parameters alphabetically', () => {
             expect(normalizeUrl('http://example.com/?a=a&b=b&c=c')).toEqual('http://example.com?a=a&b=b&c=c');
             expect(normalizeUrl('http://example.com/?b=a&c=b&a=c')).toEqual('http://example.com?a=c&b=a&c=b');
