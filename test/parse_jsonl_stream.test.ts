@@ -83,6 +83,21 @@ describe('parse_jsonl_stream', () => {
         parseJsonl.write(json);
     });
 
+    it('handles multi-byte characters split between chunks', () => {
+        const data = Buffer.from('{"status":"Žluťoučký kůň 🚀"}\n');
+
+        for (let i = 1; i < data.length; i++) {
+            const parseJsonl = new ParseJsonlStream();
+            const objects: unknown[] = [];
+            parseJsonl.on('object', (obj) => objects.push(obj));
+
+            parseJsonl.write(data.subarray(0, i));
+            parseJsonl.write(data.subarray(i));
+
+            expect(objects).toEqual([{ status: 'Žluťoučký kůň 🚀' }]);
+        }
+    });
+
     it('fails on invalid JSON', async () => {
         const parseJsonl = new ParseJsonlStream();
 
