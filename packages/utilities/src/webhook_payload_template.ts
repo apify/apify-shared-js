@@ -264,6 +264,7 @@ export class WebhookPayloadTemplate {
 
     private _getVariableReplacement(variableName: string): string | null {
         const value = this._getVariableValue(variableName);
-        return value ? JSON.stringify(value) : null;
+        // Falsy values such as 0, false or an empty string are valid, only a missing value becomes null.
+        return value === undefined || value === null ? null : JSON.stringify(value);
     }
 }

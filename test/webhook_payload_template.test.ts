@@ -241,6 +241,21 @@ describe('WebhookPayloadTemplate', () => {
             });
         });
 
+        it('should keep falsy values', () => {
+            const falsyTemplate = `{
+                "exitCode": {{resource.exitCode}},
+                "isPublic": {{resource.isPublic}},
+                "message": {{resource.message}},
+                "finishedAt": {{resource.finishedAt}},
+                "missing": {{resource.missing}}
+            }`;
+            const context = {
+                resource: { exitCode: 0, isPublic: false, message: '', finishedAt: null },
+            };
+            const expected = { exitCode: 0, isPublic: false, message: '', finishedAt: null, missing: null };
+            expect(WebhookPayloadTemplate.parse(falsyTemplate, null, context)).toEqual(expected);
+        });
+
         it('should return null when nested props not available', () => {
             const context = {
                 resource: {
