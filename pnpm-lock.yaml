@@ -164,8 +164,8 @@ importers:
         specifier: workspace:^
         version: link:../utilities
       marked:
-        specifier: ^18.4.4
-        version: 18.4.4
+        specifier: ^18.4.5
+        version: 18.4.5
 
   packages/payment_qr_codes:
     dependencies:
@@ -1999,8 +1999,8 @@ packages:
     resolution: {integrity: sha512-8P1y4FT7Tu4IN+4xFiFS1tHsT5sT+jRL/RxFvNLc/Jj3fhLH195UOav5CwdzC9VGgOvjxa88yPbzrkmE+sQaAQ==}
     engines: {node: '>= 20'}
 
-  https-proxy-agent@9.1.1:
-    resolution: {integrity: sha512-igOoinoVsf0R90H1SLF8wGERwPU316wY84YtLle2F1qJWt+syUowbhM2mEfuum0mrkKjhmv8Z0Nr9QWtXAyh+Q==}
+  https-proxy-agent@9.1.2:
+    resolution: {integrity: sha512-cYk565KB7W670JX2z21B5gMFQv7I01Rhv5yY6RcZSY6Zbv/D0mLkFKuB2meQw0yDfZdQyQLPZWRhgstUmhICPw==}
     engines: {node: '>= 20'}
 
   human-signals@8.0.1:
@@ -2128,8 +2128,8 @@ packages:
     resolution: {integrity: sha512-2/8adwnK1/+Fdjyts4r6wSpfANWw8zdNhU9U/Llk59c6O+DjSisPWPykwoL8gZmocP9Dy64S7oie2g+Mia123A==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
 
-  json-schema-traverse@1.0.0:
-    resolution: {integrity: sha512-NM8/P9n3XjXhIZn1lLhkFaACTOURQXjWhV4BA/RnOv8xvgqtqpAX9IO4mRQxSx1Rlo4tqzeqb0sOlruaOy3dug==}
+  json-schema-traverse@1.1.0:
+    resolution: {integrity: sha512-//F+WGC8uFp9ueYWUKQhHohF6O7Gud7No1BI/o8OsZ/i/m3AshiQbfgyz3tsTrdpATdM9o8/ngzoK2OmGRGeWw==}
 
   json-stringify-nice@1.1.4:
     resolution: {integrity: sha512-5Z5RFW63yxReJ7vANgW6eZFGWaQvnPE3WNmZoOJrSkGju2etKA2L5rrOa1sm877TVTFt57A80BH1bArcmlLfPw==}
@@ -2272,8 +2272,8 @@ packages:
     resolution: {integrity: sha512-i5hM0ZXY5JtjWdztpdosleuUR+K6aeGoSVFH/Z7lDjIqUnnBtE/2HtDUvlunLvWM1o/iGRUmjzV6mN1iDgtCyA==}
     engines: {node: 20 || >=22}
 
-  magic-string@1.5.3:
-    resolution: {integrity: sha512-0sEF9Kk18C0lziFk/Dkn8b3q4pCSNp19gNJeWY1FfjMFAjIgq/PgGCq9qzwoTRSVNRkR+lNG0lM7wnsncgmB1w==}
+  magic-string@1.5.4:
+    resolution: {integrity: sha512-h3hh94s2g376Fvz58EmyQopu6y+lwzlFt16iMSfhm8WY9NMCxbBszS/n6vrFU8HwZZOc+INayL+kqTi6wcOtPw==}
 
   magicast@0.5.5:
     resolution: {integrity: sha512-UicdXN8zQ3JHlxVq+28afMXPr1z7WNY6+7EJnzTdQWkTAlMLF5fNCCKxJHBQwGaNGR11581EiQmQzx73+MvszA==}
@@ -2286,8 +2286,8 @@ packages:
     resolution: {integrity: sha512-IUlTXyoHTIWxcy4ZoQEyWzPwyE5GX9At5NcJTWzlW+5JXhvWDjDOj0F0qYIgoREKRR8csah8wNpxRuDeiGlEGQ==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
 
-  marked@18.4.4:
-    resolution: {integrity: sha512-ckL5Z3LCJOwBqkBvc8CyXeLTQEuudO3UPs7aqAt//ffRQX8vsX/T5aIHmyl4ppMXUwQbZCRzGCQVtlYRgPbGkA==}
+  marked@18.4.5:
+    resolution: {integrity: sha512-iabnNqolmUQPpe52I8bWvcPRrqf7Ytl5pxF1Yq3X0A1/+qiCQG0Oj4Pj63WwLuryY0E/Uc6hr852m0VfmKfjlA==}
     engines: {node: '>= 20'}
     hasBin: true
 
@@ -2300,8 +2300,8 @@ packages:
     resolution: {integrity: sha512-vpLQEs+VLCr1nU0BXS07maYoFwlDAH0gngQuuttxIwutDFEMHq2blX+8vpgxDdK3J1PwjCJiep77OitTZ4Ll1A==}
     engines: {node: 18 || 20 || >=22}
 
-  minimatch@11.0.30:
-    resolution: {integrity: sha512-7jF/p7FDA/FuNluiP75H1ZBHTpJLQNAVOv4GLorK2Dua+jONERuMawbEJ3Za5UHmK4RxIe4Nth/44zpMQDD+uw==}
+  minimatch@11.0.31:
+    resolution: {integrity: sha512-0VVQGntbs5RFfnaw6ANgBB/l2Vxwxah4TK+yhXnTkpSpnQiBksd+msHqiZj3qhn3iTwZpFWTXZPfnOQCMTtcfA==}
     engines: {node: 20 || >=22}
 
   minimatch@11.0.8:
@@ -3503,7 +3503,7 @@ snapshots:
     dependencies:
       agent-base: 9.0.1
       http-proxy-agent: 9.1.1
-      https-proxy-agent: 9.1.1
+      https-proxy-agent: 9.1.2
       lru-cache: 11.6.8
       socks-proxy-agent: 10.1.1
     transitivePeerDependencies:
@@ -3991,7 +3991,7 @@ snapshots:
   '@tufjs/models@5.0.3':
     dependencies:
       '@tufjs/canonical-json': 2.0.0
-      minimatch: 11.0.30
+      minimatch: 11.0.31
 
   '@tybys/wasm-util@0.10.3':
     dependencies:
@@ -4104,7 +4104,7 @@ snapshots:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
-      magic-string: 1.5.3
+      magic-string: 1.5.4
     optionalDependencies:
       vite: 8.4.6(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.1)
 
@@ -4130,7 +4130,7 @@ snapshots:
     dependencies:
       fast-deep-equal: 3.1.5
       fast-uri: 3.1.9
-      json-schema-traverse: 1.0.0
+      json-schema-traverse: 1.1.0
       require-from-string: 2.0.2
 
   ansi-colors@4.1.3: {}
@@ -4637,7 +4637,7 @@ snapshots:
       - kerberos
       - supports-color
 
-  https-proxy-agent@9.1.1:
+  https-proxy-agent@9.1.2:
     dependencies:
       agent-base: 9.0.1
       debug: 4.4.3
@@ -4744,7 +4744,7 @@ snapshots:
 
   json-parse-even-better-errors@6.0.0: {}
 
-  json-schema-traverse@1.0.0: {}
+  json-schema-traverse@1.1.0: {}
 
   json-stringify-nice@1.1.4: {}
 
@@ -4916,7 +4916,7 @@ snapshots:
 
   lru-cache@11.6.8: {}
 
-  magic-string@1.5.3:
+  magic-string@1.5.4:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
@@ -4962,7 +4962,7 @@ snapshots:
       - kerberos
       - supports-color
 
-  marked@18.4.4: {}
+  marked@18.4.5: {}
 
   mathjs@15.3.0:
     dependencies:
@@ -4980,7 +4980,7 @@ snapshots:
     dependencies:
       brace-expansion: 5.1.6
 
-  minimatch@11.0.30:
+  minimatch@11.0.31:
     dependencies:
       '@isaacs/nonrecursive-glob-match': 1.1.14
       brace-expansion: 5.1.6
@@ -5747,7 +5747,7 @@ snapshots:
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
-      magic-string: 1.5.3
+      magic-string: 1.5.4
       obug: 3.0.0
       picomatch: 4.0.7
       std-env: 4.3.0
